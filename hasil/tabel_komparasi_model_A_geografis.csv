@@ -1,0 +1,4 @@
+Spesifikasi Model,R2,Moran Galat OLS,SEM Lambda,SEM Moran Galat,SEM AIC,SDM Rho,SDM AIC
+1. Model A Baseline (Tanpa Geo),0.5497,0.5494,0.7632,0.6736,-593.95,0.7065,-616.53
+"2. Geo Model 1 (+Jarak Jakarta, CLS, Kota)",0.5792,0.5509,0.7151,0.6397,-608.14,0.6832,-613.79
+"3. Geo Model 2 (+Dummies Region, Restricted SDM)",0.7123,0.3556,0.6038,0.4421,-632.4,0.5704,-642.21

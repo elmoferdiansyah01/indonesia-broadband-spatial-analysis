@@ -1,0 +1,4 @@
+Klaster,Jumlah Wilayah (N),Persen Wilayah (%),Rerata Unduh (Mbps),Median Unduh (Mbps),Rerata Unggah (Mbps),Median Unggah (Mbps),Rerata Latensi (ms),Median Latensi (ms),Rasio Tes/Perangkat,Proporsi Kota (%)
+Latensi Tinggi,49,9.55,37.5,35.95,11.64,12.32,132.42,85.1,25.29,0.0
+Standar,340,66.28,23.51,23.82,12.58,12.3,26.17,24.38,25.83,9.4
+Unggah Tinggi–Latensi Rendah,124,24.17,33.16,31.98,23.93,22.82,17.31,15.48,20.82,53.2

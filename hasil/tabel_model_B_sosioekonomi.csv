@@ -1,0 +1,17 @@
+Metrik,Nilai
+R-squared,0.2263
+Adjusted R-squared,0.2187
+F-statistic,7.281
+Prob (F-statistic),"<0,001"
+Log-Likelihood,8.5
+AIC,-4.99
+BIC,20.45
+Jumlah Observasi (N),513
+Jumlah Klaster Provinsi,38
+Tipe Kovarian,Cluster-Robust (CRV1 per 38 Provinsi Kanonik)
+Moran's I Residual OLS Model B,"0.3850 (p=<0,001)"
+Disparitas Premi Kota (Model B Sosioekonomi OLS),"+46.9% (beta=0.3849, p<0.001)"
+Disparitas Premi Kota (Model B SEM k=5),"+36.9% (beta=0.3139, p<0.001)"
+Spatial Autoregressive Lambda (SEM Model B),"0.5740 (p=<0,001)"
+Disparitas Premi Kota (Geo 2 Restricted SDM),"+4.6% (beta=0.0448, p=0.0069)"
+Disparitas Rerata Mentah (Kota vs Kab),+19.4% (31.28 vs 26.21 Mbps)

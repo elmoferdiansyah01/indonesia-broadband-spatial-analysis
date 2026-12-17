@@ -1,0 +1,6 @@
+Model,Log-Likelihood,AIC,BIC,Moran I Residual,p-val Moran
+OLS Linier (Non-Spasial),147.31,-286.62,-269.66,0.5494,"0,0010"
+Spatial Lag of X (SLX),170.24,-326.49,-296.8,0.5833,"0,0010"
+Spatial Lag Model (SLM),244.36,-478.72,-457.52,0.1524,"0,0010"
+Spatial Error Model (SEM),301.98,-593.95,-572.75,0.6736,"0,0010"
+Spatial Durbin Model (SDM),316.26,-616.53,-582.61,-0.0347,"0,0960"

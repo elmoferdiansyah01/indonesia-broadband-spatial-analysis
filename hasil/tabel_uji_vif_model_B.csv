@@ -1,0 +1,6 @@
+Variabel,VIF,Status
+ln_pdrb_pk,1.74,Bebas Multikolinearitas (< 5)
+ln_ipm,2.32,Bebas Multikolinearitas (< 5)
+ln_kepadatan,3.27,Bebas Multikolinearitas (< 5)
+is_kota,2.74,Bebas Multikolinearitas (< 5)
+ln_tests,1.59,Bebas Multikolinearitas (< 5)

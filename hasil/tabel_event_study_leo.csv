@@ -1,0 +1,8 @@
+Tahun,Koefisien Beta,Std Error (Cluster),t-Statistik,p-value,Keterangan
+2020,N/A,-,-,-,Ambang batas tes (tests >= 30) belum terpenuhi di klaster terperiksa
+2021,-0.8697,0.3236,-2.688,"0,0072",Pra-Intervensi (Uji Tren Sejajar)
+2022,0.017,0.4801,0.035,"0,9718",Pra-Intervensi (Uji Tren Sejajar)
+2023,0.0,0.0,0.0,Basis (Omitted),Tahun Referensi Pra-LEO
+2024,1.5392,0.4037,3.813,"<0,001",Pasca-Intervensi LEO
+2025,1.5023,0.4109,3.657,"<0,001",Pasca-Intervensi LEO
+Uji Simultan Pra-Tren (2021-2022),F = 862.651,-,-,"<0,001",H0 Ditolak (p < 0.05): Terdapat Perbedaan Tren Pertumbuhan Awal Pra-2024

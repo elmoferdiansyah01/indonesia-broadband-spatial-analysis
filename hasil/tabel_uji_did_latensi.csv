@@ -1,0 +1,4 @@
+Model DiD Latensi,Koefisien Beta (ln Latency),Std Error (Cluster 38 Prov),t-Statistik,p-value,N Observasi Panel,N Kab/Kota Treat,N Kab/Kota Kontrol,Median Latensi Treat Pre (ms),Median Latensi Treat Post (ms),Reduksi Median Latensi Treat (%),Median Latensi Ctrl Pre (ms),Median Latensi Ctrl Post (ms),Reduksi Median Latensi Ctrl (%)
+1. Two-Way FE Baseline Latensi (Cluster SE 38 Provinsi),-1.3525,0.081,-16.702,"<0,001",2939,10,497,645.83,119.31,-81.5,20.67,24.13,16.8
+2. Two-Way FE + Penyesuaian Pra-Tren Latensi,-1.1602,0.3194,-3.633,"<0,001",2939,10,497,645.83,119.31,-81.5,20.67,24.13,16.8
+3. Two-Way FE Tambahan + Kontrol ln_tests Latensi,-1.4989,0.1091,-13.736,"<0,001",2939,10,497,645.83,119.31,-81.5,20.67,24.13,16.8

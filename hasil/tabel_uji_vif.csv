@@ -1,0 +1,4 @@
+Variabel,VIF,Toleransi,Status
+ln_upload,1.57,0.639,Bebas Multikolinearitas (< 5)
+ln_latency,1.91,0.522,Bebas Multikolinearitas (< 5)
+ln_tests,1.8,0.555,Bebas Multikolinearitas (< 5)

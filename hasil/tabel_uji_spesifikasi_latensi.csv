@@ -1,0 +1,6 @@
+Spesifikasi,Sampel,Koefisien ln_latency,Std Error,Z-Stat,p-value,Keterangan
+1. Baseline OLS (N=513),Semua (N=513),0.1161,0.0218,5.315,"<0,001",-
+2. (a) + Dummy Latensi Tinggi,Semua (N=513),-0.0167,0.0224,-0.744,"0,4573","Dummy beta=0.3367 (<0,001)"
+3. (b) OLS Tanpa Latensi Tinggi,Filtered (N=464),-0.0839,0.0261,-3.217,"0,0014",Berbalik negatif signifikan
+4. (b) SEM Tanpa Latensi Tinggi,Filtered (N=464),-0.0715,0.0213,-3.358,"<0,001","Lambda=0.8043 (<0,001)"
+5. (c) + Kuadratik ln_latency^2,Semua (N=513),-0.5375,0.0844,-6.365,"<0,001","Kuadratik beta=0.0821 (<0,001), U-shape"

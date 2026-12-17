@@ -1,0 +1,6 @@
+Uji Diagnostik,Nilai Uji (Statistik),df,p-value
+Lagrange Multiplier (lag),273.549,1,"<0,001"
+Robust LM (lag),6.872,1,"0,0088"
+Lagrange Multiplier (error),437.354,1,"<0,001"
+Robust LM (error),170.676,1,"<0,001"
+Lagrange Multiplier (SARMA),444.226,2,"<0,001"

@@ -1,0 +1,15 @@
+outcome,varian,tahun,beta,se_cluster,t,p_normal,p_t_G1,p_wild_bootstrap,keterangan
+ln_download,dasar,2021,-0.8697,0.3236,-2.688,0.0072,0.0107,0.6642,pra
+ln_download,dasar,2022,0.017,0.4801,0.035,0.9718,0.972,0.9696,pra
+ln_download,dasar,2024,1.5392,0.4037,3.813,0.0001,0.0005,0.1074,pasca
+ln_download,dasar,2025,1.5023,0.4109,3.657,0.0003,0.0008,0.1108,pasca
+ln_download,dasar,Uji gabungan pra-tren 2021+2022,,,,,0.0,0.3263,Wald=1725.302; F=862.651; cond(V)=1.1e+03
+ln_latency,dasar,2021,-0.0941,0.1396,-0.674,0.5005,0.5047,0.5939,pra
+ln_latency,dasar,2022,-0.2062,0.2219,-0.929,0.3527,0.3587,0.6819,pra
+ln_latency,dasar,2024,-1.2834,0.2172,-5.91,0.0,0.0,0.0768,pasca
+ln_latency,dasar,2025,-1.6553,0.1443,-11.473,0.0,0.0,0.0368,pasca
+ln_latency,dasar,Uji gabungan pra-tren 2021+2022,,,,,0.5979,0.8233,Wald=1.043; F=0.522; cond(V)=2.7e+01
+ln_download,tanpa 2021,2022,0.017,0.4902,0.035,0.9724,0.9726,0.9671,pra
+ln_download,tanpa 2021,2024,1.5392,0.4122,3.734,0.0002,0.0006,0.1063,pasca
+ln_download,tanpa 2021,2025,1.5023,0.4195,3.581,0.0003,0.001,0.1082,pasca
+ln_download,tanpa 2021,Uji gabungan pra-tren 2022,,,,,0.9726,0.9642,Wald=0.001; F=0.001; cond(V)=1.0e+00

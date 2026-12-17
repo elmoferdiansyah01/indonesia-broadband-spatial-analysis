@@ -1,0 +1,8 @@
+Variabel,Koefisien (Beta),Std Error (Asymptotic),z-Statistik,p-value
+CONSTANT,5.2035,1.1372,4.575,"<0,001"
+ln_pdrb_pk,-0.0105,0.0321,-0.328,"0,7432"
+ln_ipm,-0.3298,0.2783,-1.185,"0,2360"
+ln_kepadatan,-0.023,0.0129,-1.778,"0,0755"
+is_kota,0.3139,0.0493,6.364,"<0,001"
+ln_tests,-0.04,0.0078,-5.161,"<0,001"
+LAMBDA,0.574,0.0438,13.112,"<0,001"

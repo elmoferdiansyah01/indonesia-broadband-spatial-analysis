@@ -1,0 +1,8 @@
+Tahun,Koefisien Beta (ln Latency),Std Error (Cluster 38 Prov),t-Statistik,p-value,Keterangan
+2020,N/A,-,-,-,Ambang batas tes (tests >= 30) belum terpenuhi di klaster terperiksa
+2021,-0.0941,0.1396,-0.674,"0,5005",Pra-Intervensi (Uji Tren Sejajar)
+2022,-0.2062,0.2219,-0.929,"0,3527",Pra-Intervensi (Uji Tren Sejajar)
+2023,0.0,0.0,0.0,Basis (Omitted),Tahun Referensi Pra-LEO
+2024,-1.2834,0.2172,-5.91,"<0,001",Pasca-Intervensi LEO (Penurunan Latensi)
+2025,-1.6553,0.1443,-11.473,"<0,001",Pasca-Intervensi LEO (Penurunan Latensi)
+Uji Simultan Pra-Tren (2021-2022),F = 0.522,-,-,"0,5979",H0 Tidak Ditolak (p > 0.05): Tren Sejajar Latensi Terpenuhi Bersih

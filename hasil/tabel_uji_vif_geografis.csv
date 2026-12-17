@@ -1,0 +1,13 @@
+Variabel,VIF,Toleransi,Status
+ln_upload,2.04,0.49,Bebas Multikolinearitas (< 5)
+ln_latency,2.74,0.365,Bebas Multikolinearitas (< 5)
+ln_tests,2.83,0.354,Bebas Multikolinearitas (< 5)
+ln_dist_jakarta,3.25,0.307,Bebas Multikolinearitas (< 5)
+ln_dist_cls,3.11,0.322,Bebas Multikolinearitas (< 5)
+is_kota,1.4,0.715,Bebas Multikolinearitas (< 5)
+reg_Bali & Nusa Tenggara,2.06,0.485,Bebas Multikolinearitas (< 5)
+reg_Kalimantan,2.05,0.488,Bebas Multikolinearitas (< 5)
+reg_Maluku,1.75,0.571,Bebas Multikolinearitas (< 5)
+reg_Papua,3.36,0.297,Bebas Multikolinearitas (< 5)
+reg_Sulawesi,3.03,0.33,Bebas Multikolinearitas (< 5)
+reg_Sumatera,3.14,0.318,Bebas Multikolinearitas (< 5)

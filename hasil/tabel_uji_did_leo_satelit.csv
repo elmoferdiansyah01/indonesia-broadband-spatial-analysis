@@ -1,0 +1,4 @@
+Model DiD,Koefisien Beta,Std Error (Cluster 38 Prov),t-Statistik,p-value,N Observasi Panel,N Kab/Kota Treat,N Kab/Kota Kontrol,Median Treat Pre (Mbps),Median Treat Post (Mbps),Pertumbuhan Median Treat (%),Median Ctrl Pre (Mbps),Median Ctrl Post (Mbps),Pertumbuhan Median Ctrl (%)
+1. Two-Way FE Baseline (Cluster SE 38 Provinsi),1.5486,0.113,13.701,"<0,001",2939,10,497,6.16,50.42,718.4,19.12,36.58,91.3
+2. Two-Way FE + Penyesuaian Pra-Tren,1.3996,0.6323,2.213,"0,0269",2939,10,497,6.16,50.42,718.4,19.12,36.58,91.3
+3. Two-Way FE Tambahan + Kontrol ln_tests (Uji Robustness),1.4955,0.1246,12.005,"<0,001",2939,10,497,6.16,50.42,718.4,19.12,36.58,91.3
