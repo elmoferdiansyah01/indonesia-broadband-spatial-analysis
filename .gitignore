@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.parquet
+.DS_Store
+Thumbs.db
+~$*.docx
+*.docx
+*.pdf

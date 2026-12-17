@@ -1,0 +1,14 @@
+numpy
+scipy
+pandas
+geopandas
+shapely
+duckdb
+libpysal
+spreg
+esda
+statsmodels
+scikit-learn
+openpyxl
+matplotlib
+seaborn
